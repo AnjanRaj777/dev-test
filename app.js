@@ -2,7 +2,7 @@ const expess = require('express');
 const app = expess();
 
 app.get('/', (req, res) => {
-  res.send('this is the DevOps page!!, for c1/cd pipeline');
+  res.send('this is the DevOps page!!, for c1/cd pipelinehomework');
 });
 
 app.listen(3000, () => {
